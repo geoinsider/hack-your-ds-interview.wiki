@@ -4,13 +4,13 @@
 
 # 如何参与
 
-- 成为社群成员，为本 repo 贡献有价值的内容或提供反馈。
-- 尽量参与 case-study discussion，成为主理 (host) 和协理 (facilitator)。
+- 成为社群成员，[介绍自己](https://github.com/suredream/hack-your-ds-interview/issues/3)，为本 repo 和 [wiki](https://github.com/suredream/hack-your-ds-interview/wiki) 贡献有价值的内容或提供反馈。
+- 尽量参与weekly review meeting，成为主理人 (host) 和协理人 (facilitator)。
 
 # 如何进行 weekly review meeting
 
 - 会前，由本周 host
-  * 选择并发布本周的 notebook ([example](https://app.reviewnb.com/suredream/hack-your-ds-interview/blob/main/001-titanic-random-forest-82-78.ipynb))
+  * 选择并发布本周的 notebook ([example](https://app.reviewnb.com/suredream/hack-your-ds-interview/blob/main/notebook%2F001-titanic-random-forest-82-78.ipynb))
   * 更新日程到本 repo
   * 提供与本周 review 有关的参考列表到[这里](https://github.com/suredream/hack-your-ds-interview/issues)。
 - 会前，参与者
