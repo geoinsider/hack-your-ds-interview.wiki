@@ -1,0 +1,3 @@
+- [新建一个issues](https://github.com/suredream/hack-your-ds-interview/issues/new/choose)，留下 notebook 的链接
+- notebook 的格式可以参考[这个例子](https://app.reviewnb.com/suredream/hack-your-ds-interview/blob/main/notebook/MedNoShow_Improve_Cycle4-FinalUpdate.ipynb/)
+- 新提交的 notebook 稍后会被合并到 repo 中
