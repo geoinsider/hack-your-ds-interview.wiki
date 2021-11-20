@@ -7,9 +7,9 @@
 # Archive
 
 ## session 1: take-home challenges
-- how to be more prepared to take-home challenges
+- how to be more prepared to take-home challenges (xxxx)
 
 ## session 2: binary classification
-- how to set project goal
-- EDA
-- feature engineering
+- how to set project goal (xxxx) 
+- EDA (xxxx)
+- feature engineering (xxxx)
