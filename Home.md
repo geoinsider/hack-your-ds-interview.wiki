@@ -6,6 +6,8 @@
 # Tutorial
 - git
    * [Learn Git](https://www.atlassian.com/git/tutorials)
+- deepnote
+   *
 
 
 # Archive
