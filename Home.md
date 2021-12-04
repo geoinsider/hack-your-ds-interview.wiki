@@ -3,6 +3,10 @@
 - [如何上传 notebook ]()
 - [如何准备 notebook ]()
 
+# Tutorial
+- git
+   * [Learn Git](https://www.atlassian.com/git/tutorials)
+
 
 # Archive
 
